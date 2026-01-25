@@ -1,2 +1,2 @@
-# AMQEX4
-V4 route AMQEX Celer link : https://celer.pistonite.org/view/MajoraSpeed/AMQEX4
+# AMQEX V5 route
+V5 route AMQEX Celer link : https://celer.pistonite.org/view/MajoraSpeed/AMQEX5
