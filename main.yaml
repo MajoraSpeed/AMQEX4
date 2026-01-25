@@ -96,8 +96,6 @@
         icon: bow
     - _Memory::HyruleCastle:
        notes: Windbomb to Zelda Balcony
-    - _Memory::IrchPlain:
-       notes: Blls to Irch Plain
     - _Memory::AncientColumns:
        notes: Blls to memory and after memory take jelly chuchu
     - _Equipment::Weapon<Soldier's Claymore>:
@@ -368,6 +366,8 @@
      notes: Windbomb
   - _Memory::SanidinPark:
      notes: Blls to Memory
+  - _Memory::IrchPlain:
+     notes: Blls to Irch Plain
 - Gerudo 3:
   - _Warp::Shrine::KuhTakkar:
      color: orange
